@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <!-- Calm Soft Lavender-Cream Background -->
+  <rect width="800" height="800" fill="#FDF4FF"/>
+
+  <!-- Soft Glow Circle -->
+  <circle cx="400" cy="400" r="240" fill="#FEF3C7"/>
+
+  <!-- Big Rounded Gummy Star Vitamin -->
+  <path d="M400 175 L462 295 L595 315 L498 408 L521 540 L400 478 L279 540 L302 408 L205 315 L338 295 Z" fill="#FBBF24" stroke="#78350F" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- Cute Happy Face on Star -->
+  <circle cx="355" cy="365" r="13" fill="#78350F"/>
+  <circle cx="445" cy="365" r="13" fill="#78350F"/>
+  <ellipse cx="330" cy="390" rx="18" ry="10" fill="#FB7185" opacity="0.6"/>
+  <ellipse cx="470" cy="390" rx="18" ry="10" fill="#FB7185" opacity="0.6"/>
+  <path d="M368 402 Q400 432 432 402" fill="none" stroke="#78350F" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- Small Heart Badge -->
+  <path d="M580 520 C580 495, 615 495, 615 520 C615 495, 650 495, 650 520 C650 555, 615 575, 615 585 C615 575, 580 555, 580 520 Z" fill="#FB7185" stroke="#881337" stroke-width="10" stroke-linejoin="round"/>
+</svg>
